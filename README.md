@@ -1,6 +1,6 @@
 # André Dalsochio
 
-**Software Engineer · Full Stack & Mobile** &nbsp; · &nbsp; [Portfolio](https://odalsochio.com/en) · [LinkedIn](https://www.linkedin.com/in/andre-dalsochio/)
+**Software Engineer · Full Stack & Mobile** &nbsp; · &nbsp; [Portfolio](https://odalsochio.com/) · [LinkedIn](https://www.linkedin.com/in/andre-dalsochio/)
 
 I build web apps, mobile apps and APIs. I like to start by talking to the people who use the software, especially when their work has to continue without a reliable connection.
 
