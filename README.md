@@ -16,9 +16,9 @@ I also lead the technical work of five developers supporting several products in
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| Patota · [Web](https://github.com/andredalsochio/sistema-de-patota) · [API](https://github.com/andredalsochio/patota-api) | Helps sports groups organize players, events and tournaments. | React, TypeScript, NestJS, MongoDB |
-| [Bar Boss](https://github.com/andredalsochio/bar-boss-mobile) | Lets bar owners manage events and promotions offline and sync changes with Firebase. | Flutter, Drift, Firebase |
-| [Padel Score](https://github.com/andredalsochio/padel-score) | Tracks scores and player pairings for each set, even when partners switch mid-match. | Flutter, Supabase |
+| **Squadra** · [Web](https://github.com/andredalsochio/squadra-web) · [API](https://github.com/andredalsochio/squadra-api) | Organize sports groups, generate fixtures and follow teams from the semifinals to the final. | React, TypeScript, NestJS, MongoDB |
+| [**Setora**](https://github.com/andredalsochio/setora) | Keep the score and track who played together or sat out as padel partners rotate between sets. | Flutter, Supabase |
+| [**Noitê**](https://github.com/andredalsochio/noite-mobile) | Plan a bar’s event calendar with performers, promotions and VIP access for each date. | Flutter, Firebase, Clerk |
 
 ## Tools I work with
 
